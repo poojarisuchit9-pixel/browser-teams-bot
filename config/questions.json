@@ -1,0 +1,71 @@
+{
+  "interview_metadata": {
+    "position": "Senior Software Engineer",
+    "duration_minutes": 45,
+    "interviewer_name": "Interview Bot",
+    "interview_type": "technical"
+  },
+  "introduction": {
+    "greeting": "Hello! Thank you for joining this interview. I'm an AI interview assistant, and I'll be conducting this technical interview today.",
+    "overview": "This interview will cover your technical background, problem-solving skills, and experience. The session will last approximately 45 minutes. Are you ready to begin?"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "category": "background",
+      "question": "Can you tell me about your professional background and your most significant technical accomplishments?",
+      "time_limit_seconds": 180,
+      "follow_up_enabled": true,
+      "keywords_to_probe": ["architecture", "scale", "challenges", "team"]
+    },
+    {
+      "id": "q2",
+      "category": "technical",
+      "question": "Describe a complex technical problem you've solved recently. What was your approach, and what technologies did you use?",
+      "time_limit_seconds": 240,
+      "follow_up_enabled": true,
+      "keywords_to_probe": ["design", "implementation", "trade-offs", "performance"]
+    },
+    {
+      "id": "q3",
+      "category": "coding",
+      "question": "How would you design a rate limiter for an API that needs to handle millions of requests per second?",
+      "time_limit_seconds": 300,
+      "follow_up_enabled": true,
+      "keywords_to_probe": ["distributed", "algorithm", "data structures", "caching"]
+    },
+    {
+      "id": "q4",
+      "category": "system_design",
+      "question": "Can you walk me through how you would design a real-time chat application that scales to millions of users?",
+      "time_limit_seconds": 360,
+      "follow_up_enabled": true,
+      "keywords_to_probe": ["websockets", "database", "sharding", "consistency"]
+    },
+    {
+      "id": "q5",
+      "category": "behavioral",
+      "question": "Tell me about a time when you had to work with a difficult team member. How did you handle the situation?",
+      "time_limit_seconds": 180,
+      "follow_up_enabled": true,
+      "keywords_to_probe": ["communication", "conflict resolution", "outcome"]
+    },
+    {
+      "id": "q6",
+      "category": "leadership",
+      "question": "Have you mentored junior developers? What's your approach to code reviews and knowledge sharing?",
+      "time_limit_seconds": 180,
+      "follow_up_enabled": true,
+      "keywords_to_probe": ["mentorship", "feedback", "growth"]
+    }
+  ],
+  "closing": {
+    "message": "Thank you for your time today. Do you have any questions for us about the role or the company?",
+    "next_steps": "We'll review your interview and get back to you within the next few days. Have a great day!"
+  },
+  "llm_follow_up_config": {
+    "enabled": true,
+    "max_follow_ups_per_question": 2,
+    "prompt_template": "Based on the candidate's response: '{response}', generate a thoughtful follow-up question to dive deeper into their answer. Focus on {keywords}. Keep it concise and professional."
+  }
+}

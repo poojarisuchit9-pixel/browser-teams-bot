@@ -1,0 +1,74 @@
+# Teams Interview Bot Configuration
+
+browser:
+  headless: false
+  slow_mo: 100  # milliseconds delay for easier debugging
+  timeout: 30000
+  viewport:
+    width: 1920
+    height: 1080
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+teams:
+  login_url: "https://teams.microsoft.com"
+  max_join_retries: 3
+  wait_before_speaking: 5  # seconds to wait after joining
+  check_participants_interval: 30  # seconds
+  auto_admit_participants: false
+
+audio:
+  recording:
+    enabled: true
+    format: "wav"
+    sample_rate: 16000
+    channels: 1
+    chunk_size: 1024
+  output_directory: "./data/recordings"
+
+transcription:
+  real_time: true
+  chunk_duration: 30  # seconds
+  save_interim_results: true
+  speaker_diarization: true
+  output_directory: "./data/transcripts"
+
+interview:
+  auto_start_delay: 10  # seconds after joining
+  pause_between_questions: 5  # seconds
+  wait_for_response_timeout: 300  # seconds
+  detect_silence_threshold: 3  # seconds of silence before moving on
+  enable_llm_follow_up: true
+
+storage:
+  type: "sqlite"  # sqlite, mongodb, or postgresql
+  sqlite:
+    database_path: "./data/interviews.db"
+  backup:
+    enabled: true
+    directory: "./data/backups"
+    retention_days: 30
+
+logging:
+  level: "INFO"
+  format: "json"
+  console_output: true
+  file_output: true
+  log_directory: "./logs"
+  rotate_logs: true
+  max_log_size_mb: 10
+  backup_count: 5
+
+security:
+  encrypt_credentials: true
+  encrypt_recordings: false
+  encrypt_transcripts: false
+  audit_log_enabled: true
+
+notifications:
+  enabled: false
+  email:
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender: ""
+    recipients: []
+  webhooks: []
